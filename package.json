@@ -1,0 +1,38 @@
+{
+  "name": "gas-observatory",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pages": "vite build --mode pages",
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "benchmark": "npm run build && node bench.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "prettier --single-quote --check src *.mjs vite.config.ts && npm run build && npm test",
+    "test": "node tests.mjs",
+    "startup": "npm run build && node startup.mjs",
+    "record": "npm run build && node record.mjs",
+    "start": "node public.mjs",
+    "smoke": "node smoke.mjs"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "axios": "^1.23.0",
+    "echarts": "^6.0.0",
+    "element-plus": "^2.10.0",
+    "exceljs": "^4.4.0",
+    "pinia": "^3.0.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.6.5",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "playwright-core": "^1.60.0",
+    "prettier": "^3.6.0",
+    "typescript": "~5.9.0",
+    "vite": "^7.0.0",
+    "vue-tsc": "^3.0.0"
+  }
+}

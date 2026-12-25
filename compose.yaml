@@ -1,0 +1,12 @@
+name: gas-pulse-showcase
+services:
+  demo:
+    build: .
+    ports:
+      - "127.0.0.1:5188:8080"
+    environment:
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:-http://127.0.0.1:5188}
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped

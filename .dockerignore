@@ -1,0 +1,8 @@
+**
+!dist/
+!dist/**
+!node_modules/
+node_modules/**
+!node_modules/ws/
+!node_modules/ws/**
+!public.mjs

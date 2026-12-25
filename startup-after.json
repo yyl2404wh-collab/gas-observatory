@@ -1,0 +1,26 @@
+{
+  "chrome": "151.0.7922.174",
+  "files": [
+    {
+      "file": "/assets/index-C5Wm8QBn.js",
+      "bytes": 183884,
+      "gzip": 70377
+    },
+    {
+      "file": "/assets/index-DA8HCBkT.css",
+      "bytes": 3969,
+      "gzip": 1612
+    }
+  ],
+  "gzip": 71989,
+  "ms": [
+    100,
+    104,
+    120,
+    108,
+    100,
+    116,
+    124
+  ],
+  "median": 108
+}

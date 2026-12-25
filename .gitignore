@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env*
+*.log
+*.csv
+*.xlsx
+*.sql
+*.zip
+.local/
+.idea/
+
+*.sqlite*
+accounts.txt
